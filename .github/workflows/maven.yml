@@ -19,7 +19,8 @@ jobs:
     - name: Set up JDK
       uses: actions/setup-java@v2.5.1
       with:
-        java-version: '11.0.28'
+        # renovate: datasource=java-version packageName=java
+        java-version: '11.0.29'
         distribution: 'temurin'
     - name: Build with Maven
       run: mvn -B package --file pom.xml
