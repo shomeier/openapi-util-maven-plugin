@@ -21,7 +21,8 @@
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>8</maven.compiler.release>
-    <maven.version>3.3.9</maven.version>
+    <!-- renovate: datasource=maven depName=org.apache.maven:maven-core -->
+    <maven.version>3.9.12</maven.version>
   </properties>
 
   <licenses>
